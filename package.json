@@ -1,0 +1,17 @@
+{
+  "name": "metric-label-cardinality-limiter-ts",
+  "version": "0.1.0",
+  "description": "Limits the number of distinct label-value groups a collector records.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {}
+}
